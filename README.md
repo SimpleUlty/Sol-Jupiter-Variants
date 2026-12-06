@@ -57,7 +57,7 @@ https://drive.google.com/file/d/1jOlrf7vYTgWFk43LzYdYP7Et8J8xw5gL/view?usp=drive
 
 # Step-by-step
 !!IMPORTANT!!
-If you don't have a folder named Sol-Addons, you'll need to create one.
+If you don't have a folder named Sol-Addons, you'll need to create one. Download only one Jupiter addon!
 
 Download the Jupiter variants you want and place them in the Sol-Addons folder.
 > GameData
